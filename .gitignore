@@ -1,0 +1,40 @@
+# LPU Class Automator - Git Ignore File
+# =====================================
+# This file tells Git which files to ignore (not track or share)
+
+# Private credentials file - NEVER share this
+private_config.py
+
+# Log files
+*.log
+class_automator.log
+
+# Chrome automation data
+chrome_automation/
+chrome_data/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
